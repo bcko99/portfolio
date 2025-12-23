@@ -1,0 +1,942 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>베스킨라빈스</title>
+    
+    <link rel="stylesheet" href="../../assets/css/br.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="icon" href="../../assets/images/br/ico-favicon.png" type="image/png">
+
+</head>
+<body>
+    <div id="skip-menu">
+        <a href="#container">본문바로가기</a>
+        <a href="#gnb">주메뉴바로가기</a>
+    </div>
+
+    <div class="page">
+        <div class="container" id="container">
+            <header class="header">
+                <div class="inner">
+                    <h1 class="logo">
+                        <a href="../br/br.html"><span class="hide">베스킨라빈스</span></a>
+                    </h1>
+
+                    <nav class="nav" role="navigation" aria-label="메인 메뉴">
+                        <ul class="gnb" role="menubar">
+                            <li class="gnb-menu">
+                                <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">Menu</a>
+                                <ul class="gnb-deth mt-18" role="menu">
+                                    <li><a href="#none" role="menuitem">이달의 맛</a></li>
+                                    <li><a href="#none" role="menuitem">아이스크림</a></li>
+                                    <li><a href="#none" role="menuitem">프리팩</a></li>
+                                    <li><a href="#none" role="menuitem">아이스크림케이크</a></li>
+                                    <li><a href="#none" role="menuitem">디저트</a></li>
+                                    <li><a href="#none" role="menuitem">음료</a></li>
+                                    <li><a href="#none" role="menuitem">커피</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="gnb-menu">
+                                <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">BR Play</a>
+                                <ul class="gnb-deth" role="menu">
+                                    <li class="dashed">
+                                        <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">이벤트</a>
+                                        <ul class="sub-menu" role="menu">
+                                            <li><a href="#none" role="menuitem">프로모션</a></li>
+                                            <li><a href="#none" role="menuitem">제휴혜택</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">BR Play</a>
+                                        <ul class="sub-menu" role="menu">
+                                            <li><a href="#none" role="menuitem">배라광장</a></li>
+                                            <li><a href="#none" role="menuitem">BR레시피</a></li>
+                                            <li><a href="#none" role="menuitem">마이플레이버리스트</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="gnb-menu">
+                                <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">BR Story</a>
+                                <ul class="gnb-deth mt-18" role="menu">
+                                    <li><a href="#none" role="menuitem">브랜드 스토리</a></li>
+                                    <li><a href="#none" role="menuitem">이달의 맛 히스토리</a></li>
+                                    <li><a href="#none" role="menuitem">Be Better</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="gnb-menu">
+                                <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">Delivery/Store</a>
+                                <ul class="gnb-deth" role="menu">
+                                    <li class="dashed">
+                                        <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">Store</a>
+                                        <ul class="sub-menu" role="menu">
+                                            <li><a href="#none" role="menuitem">매장 찾기</a></li>
+                                            <li><a href="#none" role="menuitem">100flavor 플래그십스토어</a></li>
+                                            <li><a href="#none" role="menuitem">워크샵 by 배스킨라빈스</a></li>
+                                            <li><a href="#none" role="menuitem">점포개설문의</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">Delivery</a>
+                                        <ul class="sub-menu" role="menu">
+                                            <li><a href="#none" role="menuitem">배달주문</a></li>
+                                            <li><a href="#none" role="menuitem">단체주문</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+
+                            <li class="gnb-menu">
+                                <a href="#none" role="menuitem" aria-haspopup="true" aria-expanded="false">배라앱</a>
+                                <ul class="gnb-deth mt-18" role="menu">
+                                    <li><a href="#none" role="menuitem">배라앱 소개 및 다운로드</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+
+                        <div class="under-bar"></div>
+                    </nav>
+
+                    <div class="funcs">
+                        <div class="field">
+                            <button type="button" class="search-btn" aria-label="검색"></button>
+                            <input type="text" id="search" class="search" value="" placeholder="">
+                        </div>
+                        <div class="login">
+                            <button type="button" class="func -login" aria-haspopup="true" aria-expanded="false">
+                                <span class="hide">로그인</span>
+                            </button>
+                            <div class="utill" role="menu">
+                                <ul class="ul">
+                                    <li><a href="#none" role="menuitem" tabindex="-1">Login</a></li>
+                                    <li><a href="#none" role="menuitem" tabindex="-1">Join</a></li>
+                                    <li><a href="#none" role="menuitem" tabindex="-1">CS center</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <button class="m-gnb-btn" aria-label="메뉴 열기">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <main class="contents">
+                <div class="main-visual">
+                    <div class="main-content">
+                        <div class="main-frame">
+                            <div class="visual">
+                                <div class="swiper -visual">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <a href="#none" class="visual-item">
+                                                <img src="../../assets/images/br/img-main-visual01.png" alt="이미지">
+                                            </a>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <a href="#none" class="visual-item">
+                                                <img src="../../assets/images/br/img-main-visual02.png" alt="이미지">
+                                            </a>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-visual-pagination"></div>
+                                </div>
+
+                                <div class="main-lists">
+                                    <div class="main-list">
+                                        <div class="main-item -promotion1">
+                                            <a href="#none">
+                                                <div class="info">
+                                                    <p class="title">
+                                                        완판신화 레디팩!<br>
+                                                        사전예약 한정 31% 할인
+                                                    </p>
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="main-item -promotion2">
+                                            <div class="info">
+                                                <div class="swiper -sub-visual">
+                                                    <div class="swiper-wrapper">
+                                                        <div class="swiper-slide">
+                                                            <a href="#none" class="sub-visual-item">
+                                                                <img src="../../assets/images/br/img-icecream.png" alt="이미지">
+                                                                <div class="text">
+                                                                    <p class="catagory">Icecream</p>
+                                                                    <p class="title">엄마는 외계인</p>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="swiper-slide">
+                                                            <a href="#none" class="sub-visual-item">
+                                                                <img src="../../assets/images/br/img-cake.png" alt="이미지">
+                                                                <div class="text">
+                                                                    <p class="catagory">Cake</p>
+                                                                    <p class="title">리얼 초코 27 큐브</p>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                        <div class="swiper-slide">
+                                                            <a href="#none" class="sub-visual-item">
+                                                                <img src="../../assets/images/br/img-blerast.png" alt="이미지">
+                                                                <div class="text">
+                                                                    <p class="catagory">Drink</p>
+                                                                    <p class="title">아이스크림 블라스트</p>
+                                                                </div>
+                                                            </a>
+                                                        </div>
+                                                    </div>
+
+                                                    <div class="swiper-sub-visual-pagination"></div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="main-item -promotion3">
+                                            <button type="button" class="main-list-button">FLAVOR OF THE MONTH</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pormotion">
+                    <h2 class="h2">Pormotion</h2>
+                    <p class="sub">배라의 다양한 혜택과 이벤트를 만나보세요</p>
+
+                    <div class="promotion-contents">
+                        <div class="swiper -promotion">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo01.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">T day 쿼터 구매 시, 30% 할인 또는 적립 혜택!</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo02.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">9월 배라위크! 레디팩 2+1 & 아메리카노 1+1</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo03.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">해피포인트 페스티벌 최대 50% OFF!</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo04.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">9월 이달의 맛, 인스타그램에 사진을 올려주세요!</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo05.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">9월 이달의 더블주니어! 이달의 맛 선택 시, 500원 추가하면 싱글레귤러를 더블주니어로 더블업!</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo06.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">쿼터 이상 구매 시, 스머프 랜덤 키링 2,900원!</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo07.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>2025-09-20</span></div>
+                                            <div class="text">모구모구 블라스트 1종 구매 시, 모구모구 PET 음료 1개 증정</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo08.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>소진 시 까지</span></div>
+                                            <div class="text">민생회복 소비쿠폰 사용 가능</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo09.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>2025-09-17</span> ~ <span>소진 시 까지</span></div>
+                                            <div class="text">해피볼 티니핑 요정 프린세스 랜덤 피규어</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo10.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>상시운영</span></div>
+                                            <div class="text">워크샵 by 배스킨라빈스 그랜드 오픈</div>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="swiper-slide">
+                                    <a href="#none" class="promotion-item">
+                                        <div class="promotion-img">
+                                            <img src="../../assets/images/br/img-promo11.png" alt="이미지">
+                                        </div>
+                                        <div class="info">
+                                            <div class="date"><span>상시운영</span></div>
+                                            <div class="text">1회용 컵 사용 줄이기 안내</div>
+                                        </div>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="swiper-promotion-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="br-menu">
+                    <h2 class="h2">Br Menu</h2>
+                    <p class="sub">배라의 메뉴를 소개합니다</p>
+
+                    <div class="menu-lists">
+                        <div class="menu-list">
+                            <a href="#none" class="menu-item">
+                                <div class="menu-img">
+                                    <img src="../../assets/images/br/img-br-menu01.png" alt="이미지">
+                                </div>
+                                <div class="menu-catagory">ICECREAM</div>
+                            </a>
+                        </div>
+                        <div class="menu-list">
+                            <a href="#none" class="menu-item">
+                                <div class="menu-img">
+                                    <img src="../../assets/images/br/img-br-menu02.png" alt="이미지">
+                                </div>
+                                <div class="menu-catagory">ICECREAM CAKE</div>
+                            </a>
+                        </div>
+                        <div class="menu-list">
+                            <a href="#none" class="menu-item">
+                                <div class="menu-img">
+                                    <img src="../../assets/images/br/img-br-menu03.png" alt="이미지">
+                                </div>
+                                <div class="menu-catagory">DESSERT</div>
+                            </a>
+                        </div>
+                        <div class="menu-list">
+                            <a href="#none" class="menu-item">
+                                <div class="menu-img">
+                                    <img src="../../assets/images/br/img-br-menu04.png" alt="이미지">
+                                </div>
+                                <div class="menu-catagory">BEVERAGE</div>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="br-new-menu">
+                        <h2 class="h2">New Item</h2>
+                        <p class="sub">새로 나온 배라의 신제품을 소개합니다</p>
+
+                        <div class="swiper -new-menu">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="new-boxs">
+                                        <div class="new-box">
+                                            <a href="#none">
+                                                <div class="box-info">
+                                                    <img src="../../assets/images/br/img-new01.png" alt="">
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="box-wraps">
+                                           <div class="box-wrap">
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new02.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -black">아이스 흑임자 경단</p>
+                                                            <div class="menu-btn -black" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new03.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -black">아이스 인절미 경단</p>
+                                                            <div class="menu-btn -black" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                           </div>
+
+                                           <div class="box-wrap">
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new04.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -rose">더 듬뿍 오렌지 앤 자몽 케이크</p>
+                                                            <div class="menu-btn -rose" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new05.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -rose">네모 블록 마이멜로디</p>
+                                                            <div class="menu-btn -rose" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                           </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="new-boxs">
+                                        <div class="new-box">
+                                            <a href="#none">
+                                                <div class="box-info">
+                                                    <img src="../../assets/images/br/img-new06.png" alt="">
+                                                </div>
+                                            </a>
+                                        </div>
+                                        <div class="box-wraps">
+                                            <div class="box-wrap">
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new07.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -rose">더 듬뿍 프루티 케이크</p>
+                                                            <div class="menu-btn -rose" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new08.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -pink">더 듬뿍 딸기 케이크</p>
+                                                            <div class="menu-btn -pink" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+
+                                            <div class="box-wrap">
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new09.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -black">(Lessly Edition) 엄마는 외계인 미니 케이크</p>
+                                                            <div class="menu-btn -beige" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                                <div class="new-box">
+                                                    <a href="#none">
+                                                        <div class="box-info">
+                                                            <img src="../../assets/images/br/img-new10.png" alt="">
+                                                        </div>
+                                                        <div class="new-menu-info">
+                                                            <p class="menu-title -brown">(Lessly Edition) 민트 초콜릿 칩 미니 케이크</p>
+                                                            <div class="menu-btn -yellow" aria-label="메뉴 버튼"></div>
+                                                        </div>
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+    
+                            <div class="swiper-new-menu-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="br-play">
+                    <h2 class="h2">BR Play</h2>
+                    <p class="sub">배라와 함께한 당신의 다양한 의견을 듣습니다</p>
+
+                    <div class="br-play-lists">
+                        <div class="br-play-list">
+                            <a href="#none" class="br-play-item">
+                                <img src="../../assets/images/br/img-br-play01.png" alt="이미지">
+                            </a>
+                        </div>
+                        <div class="br-play-list">
+                            <a href="#none" class="br-play-item">
+                                <img src="../../assets/images/br/img-br-play02.png" alt="이미지">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="be-better">
+                    <h2 class="h2">Be Better</h2>
+                    <p class="sub">배라가 사회와 함께 하는 방법, 가치 있는 같이</p>
+
+                    <div class="better-items">
+                        <div class="better-item">
+                            <a href="#none">
+                                <div class="better-img">
+                                    <img src="../../assets/images/br/img-br-better01.png" alt="이미지">
+                                </div>
+                                <div class="better-info">
+                                    <p class="tit">핑크팜 캠페인</p>
+                                    <p class="sub-text">지역 농가 상생 프로젝트</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="better-item">
+                            <a href="#none">
+                                <div class="better-img">
+                                    <img src="../../assets/images/br/img-br-better02.png" alt="이미지">
+                                </div>
+                                <div class="better-info">
+                                    <p class="tit">핑크팜 캠페인</p>
+                                    <p class="sub-text">지역 농가 상생 프로젝트</p>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="better-item">
+                            <a href="#none">
+                                <div class="better-img">
+                                    <img src="../../assets/images/br/img-br-better03.png" alt="이미지">
+                                </div>
+                                <div class="better-info">
+                                    <p class="tit">핑크팜 캠페인</p>
+                                    <p class="sub-text">지역 농가 상생 프로젝트</p>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="br-benefit">
+                    <h2 class="h2">BR Benefit</h2>
+                    <p class="sub">배라와 함께 다양한 혜택을 즐기세요</p>
+
+                    <div class="swiper -benefit">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit01.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit02.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit03.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit04.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit05.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit06.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit07.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit08.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit09.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit10.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="swiper-slide">
+                                <a href="#none" class="benefit-item">
+                                    <div class="benefit-img">
+                                        <img src="../../assets/images/br/img-benefit11.png" alt="이미지">
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="br-store-way">
+                    <div class="br-box -store">
+                        <div class="h-group">
+                            <h2 class="h2">Store</h2>
+                            <p class="sub">
+                                내 주변 가까운<br>
+                                배스킨라빈스 매장을 찾아보세요
+                            </p>
+                        </div>
+                        
+                        <a href="#none" class="store-img">
+                            <img src="../../assets/images/br/img-store-map.png" alt="이미지">
+                        </a>
+                    </div>
+
+                    <div class="br-box -way">
+                        <div class="h-group">
+                            <h2 class="h2">BR Way</h2>
+                            <p class="sub">
+                                오랜 시간 우리 곁에 함께한<br>
+                                배스킨라빈스의 이야기
+                            </p>
+                        </div>
+                        
+                        <a href="#none" class="store-img">
+                            <img src="../../assets/images/br/img-story.png" alt="이미지">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer">
+                    <div class="inner">
+                        <ul class="foot-lists">
+                            <li><a href="#none">신규 직영점 입점제의</a></li>
+                            <li><a href="#none">점포개설문의</a></li>
+                            <li><a href="#none">채용문의</a></li>
+                            <li><a href="#none">윤리신고센터</a></li>
+                            <li><a href="#none">해피포인트카드 이용약관</a></li>
+                            <li><a href="#none">배스킨라빈스 리워드 이용약관</a></li>
+                            <li><a href="#none">개인정보처리방침</a></li>
+                            <li><a href="#none">영상정보처리기기운영관리방침</a></li>
+                            <li><a href="#none">안전보건 경영방침</a></li>
+                            <li><a href="#none">공정거래자율준수</a></li>
+                            <li><a href="#none">거래희망회사 사전등록</a></li>
+                        </ul>
+
+                        <div class="footer-site">
+                            <div class="site-info">
+                                <img class="footer-logo" src="../../assets/images/br/img-footer-logo.png" alt="비알코리아 로고" tabindex="0">
+                                <p class="info-text" tabindex="0">사업자 등록번호 : 303-81-09535</p>
+                                <p class="info-text" tabindex="0">비알코리아(주) 대표이사 도세호</p>
+                                <address class="info-text" tabindex="0">서울특별시 서초구 남부순환로 2620(양재동 11-149번지)</address>
+                                <p class="info-text" tabindex="0">TEL : <a href="tel:080-555-3131" class="info-link">080-555-3131</a></p>
+                                <p class="info-text" tabindex="0">개인정보관리책임자 : 이경은/실장</p>
+                                <p class="info-text" tabindex="0">Copyright © 2023 BRKOREA Company. All Rights Reserved.</p>
+                            </div>
+
+                            <div class="foot-menu">
+                                <ul class="foot-menu-lists">
+                                    <li class="foot-menu-list">
+                                        <a href="#none">Menu</a>
+                                        <ul class="foot-menu-detail">
+                                            <li><a href="#none">이달의 맛</a></li>
+                                            <li><a href="#none">아이스크림</a></li>
+                                            <li><a href="#none">프리팩</a></li>
+                                            <li><a href="#none">아이스크림 케이크</a></li>
+                                            <li><a href="#none">디저트</a></li>
+                                            <li><a href="#none">음료</a></li>
+                                            <li><a href="#none">커피</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="foot-menu-list">
+                                        <a href="#none">BR Play</a>
+                                        <ul class="foot-menu-detail">
+                                            <li><a href="#none">이벤트</a></li>
+                                            <li><a href="#none">배라광장</a></li>
+                                            <li><a href="#none">BR레시피</a></li>
+                                            <li><a href="#none">마이플레이버리스트</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="foot-menu-list">
+                                        <a href="#none">BR Story</a>
+                                        <ul class="foot-menu-detail">
+                                            <li><a href="#none">브랜드 스토리</a></li>
+                                            <li><a href="#none">이달의 맛 히스토리</a></li>
+                                            <li><a href="#none">Be Better</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="foot-menu-list">
+                                        <a href="#none">Delivery/Store</a>
+                                        <ul class="foot-menu-detail">
+                                            <li><a href="#none">매장 찾기</a></li>
+                                            <li><a href="#none">100flavor 플래그십스토어</a></li>
+                                            <li><a href="#none">워크샵 by 배스킨라빈스</a></li>
+                                            <li><a href="#none">점포개설문의</a></li>
+                                            <li><a href="#none">배달주문</a></li>
+                                            <li><a href="#none">단체주문</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="foot-menu-list">
+                                        <a href="#none">배라앱</a>
+                                        <ul class="foot-menu-detail">
+                                            <li><a href="#none">배라앱 소개 및 다운로드</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="foot-menu-list">
+                                        <a href="#none">Information Center</a>
+                                        <ul class="foot-menu-detail">
+                                            <li><a href="#none">고객센터</a></li>
+                                            <li><a href="#none">소비자중심경영(CCM)</a></li>
+                                            <li><a href="#none">공지사항</a></li>
+                                            <li><a href="#none">보도자료</a></li>
+                                            <li><a href="#none">공정거래자율준수</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="footer-utills">
+                            <div class="footer-utill">
+                                <ul class="site-relations">
+                                    <li>
+                                        <a href="#none" class="relations-link">
+                                            <img src="../../assets/images/br/img-footer01.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none" class="relations-link">
+                                            <img src="../../assets/images/br/img-footer02.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none" class="relations-link">
+                                            <img src="../../assets/images/br/img-footer03.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none" class="relations-link">
+                                            <img src="../../assets/images/br/img-footer04.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none" class="relations-link">
+                                            <img src="../../assets/images/br/img-footer05.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            
+                            <div class="footer-utill">
+                                <ul class="sns-list">
+                                    <li>
+                                        <a href="#none">
+                                            <img src="../../assets/images/br/img-app.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none">
+                                            <img src="../../assets/images/br/img-instagram.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none">
+                                            <img src="../../assets/images/br/img-youtube.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none">
+                                            <img src="../../assets/images/br/img-facebook.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#none">
+                                            <img src="../../assets/images/br/img-magazine.png" alt="이미지">
+                                        </a>
+                                    </li>
+                                </ul>
+
+                                <div class="family-site">
+                                    <button class="family-button" aria-expanded="false" aria-controls="familyList">FAMILY SITE</button>
+
+                                    <ul id="familyList" class="family-list">
+                                        <li><a href="#none">SPC그룹사이트</a></li>
+                                        <li><a href="#none">SPC MAGAZINE</a></li>
+                                        <li><a href="#none">해피포인트카드</a></li>
+                                        <li><a href="#none">파스쿠찌</a></li>
+                                        <li><a href="#none">삼립</a></li>
+                                        <li><a href="#none">파리바게뜨</a></li>
+                                        <li><a href="#none">던킨</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-latest.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="../../assets/js/br.js"></script>
+    <script>
+        var swiperVisual = new Swiper('.swiper.-visual', {
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-visual-pagination',
+                clickable: true,
+            },
+        });
+
+        var swiperSubVisual = new Swiper('.swiper.-sub-visual', {
+            loop: true,
+            autoplay: {
+                delay: 5000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: '.swiper-sub-visual-pagination',
+                clickable: true,
+            },
+        });
+
+        var swiperPromotion = new Swiper('.swiper.-promotion', {
+            slidesPerView: 5,
+            spaceBetween: 20,
+            slidesPerGroup: 5,
+            slidesOffsetBefore: 50,
+            slidesOffsetAfter: 50,
+            pagination: {
+                el: '.swiper-promotion-pagination',
+                clickable: true,
+                renderBullet: function (index, className) {
+                    return `<span class="${className}"></span>`;
+                }
+            },
+        });
+
+        var swiperPromotion = new Swiper('.swiper.-new-menu', {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            pagination: {
+                el: '.swiper-new-menu-pagination',
+                clickable: true,
+            },
+        });
+
+        var swiperBenefit = new Swiper('.swiper.-benefit', {
+            // autoplay: {
+            //     delay: 3000, 
+            //     desableOnInteraction: false, 
+            // },
+            loop: true,
+            speed: 1000,
+            slidesPerView: 'auto',
+            spaceBetween: 20,
+            slidesOffsetBefore: 20,
+            // slidesOffsetAfter: 60,
+        });
+
+        var btn = document.querySelector('.m-gnb-btn');
+            btn.addEventListener('click', function(){
+            btn.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

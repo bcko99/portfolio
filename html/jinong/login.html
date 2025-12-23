@@ -1,0 +1,140 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+	<meta charset="UTF-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>로그인</title>
+	<link rel="stylesheet" href="../../assets/css/jinong.css">
+</head>
+<body>
+	<div class="login">
+		<div class="login-container">
+			<div class="login-contents">
+				<div class="login-wrap">
+					<div class="login-header">
+						<a href="../jinong/main.html" target="_blank">
+							<div class="login-logo">
+								<span class="blind">JINONG</span>
+							</div>
+						</a>
+						<p class="p"><span class="bold">지역 통합시스템</span>에 오신 것을 환영합니다.</p>
+					</div>
+		
+					<div class="login-item">
+						<div class="logincon">
+							<div><input type="text" class="input-txt" placeholder=" ID"></div>
+							<div><input type="password" class="input-txt" placeholder=" Password"></div>
+						</div>
+		
+						<div class="login-btn">
+							<button type="button" class="btn">로그인</button>
+						</div>
+		
+						<div class="check">
+							<input type="checkbox" id="chk">
+							<label for="chk">ID기억하기</label>
+						</div>
+		
+						<div class="kakao-login">
+							<button type="button" class="kakao-btn">카카오계정으로 로그인</button>
+						</div>
+		
+						<div class="login-bottom">
+							<button href="../jinong/register.html" class="btn btn-primary">ID 찾기</button>
+							<button href="../jinong/register.html" class="btn btn-primary">Password 찾기</button>
+							<a href="../jinong/register.html" class="btn btn-primary" target="_blank">회원가입</a>
+						</div>
+					</div>
+				</div>
+
+				<div class="login-footer">
+					<p>경기도 안양시 동안구 시민대로 248번길 25 안양창조산업진흥원 801, 804호</p>
+					<p>TEL. 031-360-1970 (상담가능시간 : 평일 09:00 ~ 18:00)</p>
+					<p>COPYRIGHT © 2021 JINONG. ALL RIGHTS RESERVED.</p>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<div class="dim">
+		<div class="popup">
+			<div class="p-header">
+				<p>ID/PW 찾기</p>
+				<button type="button" class="close"></button>
+			</div>
+			
+			<div class="tab" data-role="tab">
+				<ul class="list" role="tablist">
+					<li class="tab-item">
+						<button id="tab-1" class="tab-button" role="tab" aria-selected="true" aria-controls="tab-panel-1" tabindex="0">아이디</button>
+					</li>
+					<li class="tab-item">
+						<button id="tab-2" class="tab-button" role="tab" aria-selected="false" aria-controls="tab-panel-2" tabindex="-1">비밀번호</button>
+					</li>
+				</ul>
+			</div>
+
+			<div class="tab-panel-item">
+				<div id="tab-panel-1" class="tab-inner" role="tabpanel" aria-labelledby="tab-1" tabindex="0">
+					<p>ID를 잊으셨나요?</p>
+					<p>회원가입 시 등록된 정보가 일치할 경우 인증번호가 발송되며, 인증 후 ID 확인이 가능합니다.</p>
+					
+					<div class="id-item">
+						<div class="group">
+							<input type="text" placeholder="이름을 입력해주세요" title="이름 입력">
+						</div>
+
+						<div class="flex-group">
+							<input type="text" class="phone" placeholder="휴대폰번호를 입력해주세요(-없이 입력)" title="휴대폰번호 입력">
+							<button type="button">인증번호 받기</button>
+						</div>
+
+						<div class="group">
+							<input type="text" placeholder="인증번호를 입력해주세요" title="인증번호 입력">
+							<span class="time">03:00</span>
+						</div>
+					</div>
+
+					<div class="under-btn">
+						<button type="button">ID 찾기</button>
+					</div>
+				</div>
+
+				<div id="tab-panel-2" class="tab-inner" role="tabpanel" aria-labelledby="tab-2" tabindex="-1" hidden="true">
+					<p>PW를 잊으셨나요?</p>
+					<p>회원가입 시 등록된 정보가 일치할 경우 인증번호가 발송되며, 인증 후 임시 PW가 발급됩니다.</p>
+					
+					<div class="id-item">
+						<div class="group">
+							<input type="text" placeholder="이름을 입력해주세요" title="이름 입력">
+						</div>
+
+						<div class="group">
+							<input type="text" placeholder="이름을 입력해주세요" title="이름 입력">
+						</div>
+
+						<div class="flex-group">
+							<input type="text" class="phone" placeholder="휴대폰번호를 입력해주세요(-없이 입력)" title="휴대폰번호 입력">
+							<button type="button">인증번호 받기</button>
+						</div>
+						
+						<div class="group">
+							<input type="text" placeholder="인증번호를 입력해주세요" title="인증번호 입력">
+							<span class="time">03:00</span>
+						</div>
+					</div>
+
+					<div class="under-btn">
+						<button type="button">PW 찾기</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="https://code.jquery.com/jquery-3.6.0.js"></script>
+	<script src="../../assets/js/jinong.js"></script>
+</body>
+</html>
